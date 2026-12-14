@@ -1,8 +1,3 @@
-## Hi there 👋
-
-<!--
-**calvintien1998/calvintien1998** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # Yu-Hao Tien
 
 I am a production planner with a background in industrial engineering and experience in server and rack manufacturing. My interests include material readiness, production scheduling, supply-chain analytics, and practical decision-support tools.
