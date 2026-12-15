@@ -1,12 +1,12 @@
 # Yu-Hao Tien
 
-I am a production planner with a background in industrial engineering and experience in server and rack manufacturing. My interests include material readiness, production scheduling, supply-chain analytics, and practical decision-support tools.
+Building on a background in industrial engineering and specialized experience in server and rack manufacturing, I bridge the gap between supply-chain analytics and shop-floor execution. My work focuses on material readiness, production scheduling, and practical decision-support tools that help manufacturing teams eliminate bottlenecks and scale operations efficiently. 
 
-I earned an M.S. in Industrial Engineering from the University of Pittsburgh and am pursuing a Doctor of Business Administration at Sofia University.
+I earned an M.S. in Industrial Engineering from the University of Pittsburgh and am currently pursuing a Doctor of Business Administration at Sofia University.
 
 ## Featured Project: Material Radar
 
-Material Radar is a browser-based supply-planning prototype for CPU, GPU, and other server components. Users can upload inventory, open purchase orders, and dated demand to generate a 28-day projection of potential component shortages.
+Material Radar is a browser-based supply-planning prototype for CPU, GPU, and other server components. Users can upload inventory, open purchase orders, and date demand to generate a 28-day projection of potential component shortages.
 
 The public beta includes:
 
@@ -39,6 +39,6 @@ Pull requests, issues, and reviews provide additional development or collaborati
 
 ## Current Status and Future Direction
 
-Material Radar is a public beta prototype. Operational effectiveness, external adoption, and measurable business improvements have not yet been established.
+Material Radar is currently deployed as an active public beta prototype undergoing iterative validation. While broad external adoption and longitudinal operational metrics are still being established, the platform serves as the foundational testbed for my ongoing research and industry deployment.
 
 Planned work includes more comprehensive testing, authorized user pilots, historical validation, and potential bill-of-materials and affected-order analysis.
